@@ -7,7 +7,7 @@
 
 Repositório com o acervo oficial de provas e gabaritos da **Transpetro — Ênfase 22: Engenharia de Telecomunicações** (Fundação Cesgranrio) e o aplicativo Android **Transpetro Telecom Quiz**, desenvolvido em **Kotlin + Jetpack Compose** para treino rápido **100% offline** com narração e feedback por voz em português (`pt-BR`).
 
-Autor: **[Daniel Soares De Oliveira (@danielsoares15)](https://github.com/danielsoares15)**
+Autor: **[Daniel Soares De Oliveira (@danielsoares15)](https://github.com/danielsoares15)** • **[Download do APK (Releases)](https://github.com/danielsoares15/Transpetro-Enfase-22-e-app-offline-Telecom-Quiz-v1.1/releases)**
 
 ---
 
@@ -30,6 +30,10 @@ O projeto une duas frentes para estudo focado de Engenharia de Telecomunicaçõe
 
 1. **Acervo oficial em PDF** na raiz do repositório com cadernos de provas e gabaritos definitivos (2012, 2018 e 2023).
 2. **Aplicativo Android nativo (`TranspetroQuizApp`)** com 40 questões curadas sem dependência de diagramas/figuras, roteiros falados naturais para acerto/erro, timer configurável em ritmo acelerado e modo **Sprint Ouvinte** para estudar apenas ouvindo.
+
+<p align="center">
+  <img src="./docs/app-home.jpg" alt="Transpetro Telecom Quiz rodando no Android" width="320" />
+</p>
 
 ---
 

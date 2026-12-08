@@ -6,7 +6,11 @@
 
 Aplicativo Android **100% offline** para treino de questões da **Transpetro — Ênfase 22: Engenharia de Telecomunicações** (banca Fundação Cesgranrio), com narração dos enunciados, explicações imediatas por voz em `pt-BR` via `android.speech.tts.TextToSpeech` e modo passivo **Sprint Ouvinte**.
 
-Autor: **[Daniel Soares De Oliveira (@danielsoares15)](https://github.com/danielsoares15)**
+Autor: **[Daniel Soares De Oliveira (@danielsoares15)](https://github.com/danielsoares15)** • **[Download do APK (Releases)](https://github.com/danielsoares15/Transpetro-Enfase-22-e-app-offline-Telecom-Quiz-v1.1/releases)**
+
+<p align="center">
+  <img src="../docs/app-home.jpg" alt="Transpetro Telecom Quiz rodando no Android" width="320" />
+</p>
 
 ---
 
