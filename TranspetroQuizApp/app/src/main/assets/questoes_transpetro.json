@@ -1,0 +1,642 @@
+[
+  {
+    "id": 1,
+    "banca": "Cesgranrio - Transpetro 2023 (Q21)",
+    "area": "Antenas e Propagação",
+    "enunciado": "Os conjuntos de antenas são formados por um aglomerado de irradiadores conhecidos como elementos. Cada elemento recebe um sinal de entrada, cujas amplitude e fase podem variar entre eles. Considerando-se essa definição, a antena considerada um conjunto é a antena",
+    "alternativas": [
+      "A) helicoidal",
+      "B) log-periódica",
+      "C) monopolo",
+      "D) parabólica",
+      "E) rômbica"
+    ],
+    "correta": 1,
+    "audio_acerto": "Boa! A antena log-periódica é um conjunto de dipolos de comprimentos variados alimentados por uma linha em fase alternada.",
+    "audio_erro": "Opa, a correta é a letra B. A antena log-periódica é composta por um conjunto de elementos irradiadores acoplados, ao contrário da helicoidal, monopolo, parabólica ou rômbica."
+  },
+  {
+    "id": 2,
+    "banca": "Cesgranrio - Transpetro 2023 (Q23)",
+    "area": "Comunicações Celulares (5G)",
+    "enunciado": "A 5ª geração de sistemas sem fio, conhecida como 5G, está em crescente expansão no Brasil, após o leilão para a concessão de direitos de exploração de faixas de frequência realizado pela Anatel, em 2021. O Release 15 da especificação feita pelo 3GPP (3rd Generation Partnership Project), com a colaboração de diversas empresas do mercado, foi finalizado em junho de 2018, quando esse padrão foi introduzido. Com relação às especificações e desafios do 5G, sabe-se que",
+    "alternativas": [
+      "A) o aumento exponencial da troca de mensagens de texto, particularmente provocado pela explosão das redes sociais, foi um dos grandes impulsionadores da evolução para as redes 5G.",
+      "B) o 5G evoluiu para frequências cada vez mais altas, particularmente no sentido das ondas milimétricas, o que contribuiu para o aumento do alcance individual de cada estação.",
+      "C) a tecnologia 5G oferece uma banda extremamente larga e com uma densidade de conexões muito maior que a das redes 4G, o que faz com que a latência não precise ser reduzida.",
+      "D) a tecnologia 5G usa células pequenas que complementam a operação de estações-base maiores, operando em ondas milimétricas e com o uso de conjuntos de antenas MIMO massivas.",
+      "E) as redes 5G não requerem mudanças substanciais na tecnologia de acesso rádio e algoritmos de camada física, em relação às redes 4G, principalmente no formato standalone (SA)."
+    ],
+    "correta": 3,
+    "audio_acerto": "Boa! O 5G combina células pequenas em ondas milimétricas com conjuntos de antenas MIMO massivas para ampliar capacidade e velocidade.",
+    "audio_erro": "Opa, a correta é a letra D. O 5G usa ondas milimétricas que reduzem o alcance individual, compensando com células pequenas e MIMO massivo, além de exigir baixa latência e nova interface de rádio."
+  },
+  {
+    "id": 3,
+    "banca": "Cesgranrio - Transpetro 2023 (Q24)",
+    "area": "Sistemas Ópticos e SDH",
+    "enunciado": "Em meados dos anos 80, a falta de padrões para as redes ópticas levou a uma proliferação de interfaces proprietárias, onde os sistemas de uma fabricante não conversavam com os de outras. Diante da necessidade de padronização, um novo padrão de rede óptica síncrona, o SDH (Synchronous Digital Hierarchy), foi desenvolvido pelo ITU-T. Com relação ao SDH, verifica-se que o(s)",
+    "alternativas": [
+      "A) padrão define uma hierarquia digital, também chamada de nível de portadora óptica (OC), com uma taxa de dados básica de 50 Mbps.",
+      "B) nível STS (Synchronous Transport Signal) refere-se à quantidade de bits do código de correção de erros.",
+      "C) nível STS-1 define um quadro com 9 linhas de 90 bytes, e a duração total do quadro síncrono deve ser de 125 µs.",
+      "D) primeiros 6 bytes de cada linha do STS-1 contêm o cabeçalho de transporte, que é usado para funções de controle.",
+      "E) últimos 84 bytes de cada linha do STS-1 contêm a carga útil de dados, que é a informação que se deseja transmitir."
+    ],
+    "correta": 2,
+    "audio_acerto": "Isso mesmo! No padrão STS-1, cada quadro possui nove linhas por noventa colunas de bytes, com duração fixa de cento e vinte e cinco microssegundos.",
+    "audio_erro": "Opa, a correta é a letra C. O quadro STS-1 tem nove linhas de noventa bytes e dura cento e vinte e cinco microssegundos, o que resulta em cinquenta e um vírgula oitenta e quatro megabits por segundo."
+  },
+  {
+    "id": 4,
+    "banca": "Cesgranrio - Transpetro 2023 (Q25)",
+    "area": "Antenas e Propagação",
+    "enunciado": "O espaço ao redor de uma antena é normalmente dividido em 3 regiões: Região de Campo Próximo Reativo, Região de Campo Próximo Radiante (ou Região de Fresnel) e Região de Campo Distante (ou Região de Fraunhofer). A Região de Campo Distante apresenta as seguintes características:",
+    "alternativas": [
+      "A) Os campos elétrico e magnético produzidos pela antena possuem uma frente de onda plana.",
+      "B) Os campos elétrico e magnético produzidos pela antena estão em quadratura de fase.",
+      "C) A impedância da onda produzida pela antena é uma grandeza puramente imaginária.",
+      "D) O vetor de Poynting produzido pela antena é uma grandeza imaginária, nessa região.",
+      "E) O diagrama de irradiação da antena é, essencialmente, independente da distância da antena."
+    ],
+    "correta": 4,
+    "audio_acerto": "Boa! Na região de campo distante, ou de Fraunhofer, o diagrama de irradiação da antena independe da distância radial.",
+    "audio_erro": "Opa, a correta é a letra E. No campo distante, os campos elétrico e magnético estão em fase, a frente de onda é esférica localmente plana, a impedância é real e o diagrama de irradiação não varia com a distância."
+  },
+  {
+    "id": 5,
+    "banca": "Cesgranrio - Transpetro 2023 (Q26)",
+    "area": "Antenas e Propagação",
+    "enunciado": "As antenas possuem diversos parâmetros que as caracterizam e que variam de acordo com as suas dimensões elétricas. Uma antena do tipo dipolo teve seu comprimento variado desde o de um dipolo infinitesimal até o de um dipolo de onda cheia, no qual o comprimento físico do dipolo é igual ao comprimento de onda do sinal transmitido. Para esse dipolo, o parâmetro que cresceu monotonicamente, na medida em que o comprimento elétrico foi aumentado, foi a",
+    "alternativas": [
+      "A) diretividade",
+      "B) largura de feixe de meia potência",
+      "C) largura de feixe entre nulos",
+      "D) distância angular entre os lóbulos laterais",
+      "E) reatância de entrada"
+    ],
+    "correta": 0,
+    "audio_acerto": "Acertou! Do dipolo infinitesimal até o dipolo de onda cheia, a diretividade cresce monotonicamente com o aumento do comprimento elétrico.",
+    "audio_erro": "Opa, a correta é a letra A. Enquanto a largura de feixe reduz e a reatância oscila com o comprimento do dipolo até um comprimento de onda, a diretividade cresce de forma contínua."
+  },
+  {
+    "id": 6,
+    "banca": "Cesgranrio - Transpetro 2023 (Q28)",
+    "area": "Sistemas Ópticos e SDH",
+    "enunciado": "As fibras ópticas constituem um meio de transmissão guiado, cujas portadoras se encontram na faixa de frequências do infravermelho próximo (THz), quando usadas para comunicações. Elas possuem diversas características especiais que as tornam um excelente meio de transmissão de dados em alta velocidade. Dentre essas características, observa-se que",
+    "alternativas": [
+      "A) a atenuação e a dispersão nas fibras ópticas limitam a máxima distância permitida para o enlace, sem afetar a máxima taxa de transmissão, por conta da alta largura de banda das fibras.",
+      "B) a reflexão na interface entre o núcleo e a casca, no interior da fibra, deve ser minimizada para aumentar a potência óptica transmitida.",
+      "C) as fibras ópticas usadas em sistemas de comunicações possuem aberturas numéricas muito pequenas, o que aumenta tanto a quantidade de luz acoplada à fibra como a dispersão intermodal.",
+      "D) as fibras monomodo possuem diâmetros tipicamente menores que as fibras multimodo, o que faz com que essas fibras monomodo apresentem taxas de transmissão menores.",
+      "E) o ângulo crítico define o limite para a ocorrência da reflexão interna total no interior das fibras ópticas e varia em função dos índices de refração do núcleo e da casca."
+    ],
+    "correta": 4,
+    "audio_acerto": "Boa! A reflexão interna total que confina a luz no núcleo da fibra depende diretamente do ângulo crítico dado pelos índices de refração do núcleo e da casca.",
+    "audio_erro": "Opa, a correta é a letra E. A fibra óptica guia a luz por reflexão interna total acima do ângulo crítico, definido pela razão entre os índices de refração da casca e do núcleo."
+  },
+  {
+    "id": 7,
+    "banca": "Cesgranrio - Transpetro 2023 (Q30)",
+    "area": "Antenas e Propagação",
+    "enunciado": "Para um enlace rádio ser considerado sobre Terra Plana, a distância para o Horizonte Rádio deve ser calculada. É necessária a instalação de uma antena no alto de uma torre de 2,9 metros, que será instalada em uma elevação de 19,6 metros, sem nenhum obstáculo ao redor que bloqueie o Horizonte Rádio. Considerando-se que o raio equivalente da Terra no local escolhido é de 8.450 km, qual é o valor, em km, que mais se aproxima da distância para o Horizonte Rádio dessa antena?",
+    "alternativas": [
+      "A) 4,1",
+      "B) 7,0",
+      "C) 18,2",
+      "D) 19,5",
+      "E) 31,0"
+    ],
+    "correta": 3,
+    "audio_acerto": "Mandou bem! Somando dois vírgula nove metros da torre com dezenove vírgula seis de elevação dá vinte e dois vírgula cinco metros, resultando em dezenove vírgula cinco quilômetros de horizonte rádio.",
+    "audio_erro": "Opa, a correta é a letra D. A altura total é vinte e dois vírgula cinco metros. Aplicando raiz quadrada de duas vezes oito mil quatrocentos e cinquenta quilômetros vezes a altura em quilômetros, obtemos dezenove vírgula cinco quilômetros."
+  },
+  {
+    "id": 8,
+    "banca": "Cesgranrio - Transpetro 2023 (Q31)",
+    "area": "Segurança da Informação",
+    "enunciado": "Um dos tipos de ataque que o firewall de um site deve impedir é aquele em que um invasor envia um pacote SYN do protocolo TCP para estabelecer uma conexão. O site aloca um slot de conexão e envia um pacote de sinalização SYN+ACK como resposta. Se o invasor não responder, o slot fica alocado até um tempo-limite. Se o invasor for programado para enviar um número excessivo de solicitações de conexão, todos os slots serão alocados, e nenhuma conexão legítima será efetuada. Esse tipo de ataque é conhecido como",
+    "alternativas": [
+      "A) DoS (Denial of Service)",
+      "B) DDoS (Distributed Denial of Service)",
+      "C) Phishing",
+      "D) Tunelamento DNS",
+      "E) Ataque à cadeia de suprimento"
+    ],
+    "correta": 0,
+    "audio_acerto": "Boa! Esgotar os slots de conexão com pacotes SYN sem concluir o aperto de mão TCP caracteriza um ataque de negação de serviço, o DoS.",
+    "audio_erro": "Opa, a correta é a letra A. Como o enunciado descreve um único invasor enviando excesso de pacotes SYN sem responder ao SYN ACK, trata-se de um ataque SYN flood do tipo DoS."
+  },
+  {
+    "id": 9,
+    "banca": "Cesgranrio - Transpetro 2023 (Q32)",
+    "area": "Telefonia e Videoconferência",
+    "enunciado": "O Protocolo SIP, no estabelecimento de uma conferência entre diversos participantes em uma rede IP, utiliza qual protocolo de transporte para o envio de pedidos de conexão multicast?",
+    "alternativas": [
+      "A) UDP (User Datagram Protocol)",
+      "B) TCP (Transmission Control Protocol)",
+      "C) RSVP (Resource Reservation Setup Protocol)",
+      "D) SNMP (Simple Network Management Protocol)",
+      "E) RTP (Real-Time Protocol)"
+    ],
+    "correta": 0,
+    "audio_acerto": "Acertou! Para mensagens multicast no estabelecimento de sessões, o protocolo SIP utiliza o transporte sem conexão UDP.",
+    "audio_erro": "Opa, a correta é a letra A. O SIP roda sobre TCP ou UDP, porém quando envolve envio de requisições para grupos multicast, apenas o UDP suporta esse modo de transporte."
+  },
+  {
+    "id": 10,
+    "banca": "Cesgranrio - Transpetro 2023 (Q33)",
+    "area": "Antenas e Propagação",
+    "enunciado": "Uma antena possui impedância igual a 40 - j36 Ω e eficiência de radiação igual a 80% na frequência de 8 GHz. Sabendo-se que j = √(-1), a resistência de radiação, em Ω, é igual a",
+    "alternativas": [
+      "A) 50",
+      "B) 45",
+      "C) 32",
+      "D) 28,8",
+      "E) -28,8"
+    ],
+    "correta": 2,
+    "audio_acerto": "Boa! A resistência total da antena é a parte real da impedância, quarenta ohms. Multiplicando pela eficiência de oitenta por cento, chegamos a trinta e dois ohms.",
+    "audio_erro": "Opa, a correta é a letra C. A resistência de entrada é a parte real da impedância, igual a quarenta ohms. Aplicando oitenta por cento de eficiência de radiação, a resistência de radiação vale trinta e dois ohms."
+  },
+  {
+    "id": 11,
+    "banca": "Cesgranrio - Transpetro 2023 (Q34)",
+    "area": "Telefonia e Videoconferência",
+    "enunciado": "Uma fábrica possui dois prédios em seu complexo. Cada prédio tem uma central telefônica convencional digital que atende a todos os assinantes locais. A conexão entre as placas de tronco digital das duas centrais é realizada por um par de fibras ópticas por onde trafegam dois tributários E1. O número máximo de ligações fixas locais simultâneas entre dois assinantes localizados em prédios distintos é igual a",
+    "alternativas": [
+      "A) 32",
+      "B) 30",
+      "C) 64",
+      "D) 60",
+      "E) 120"
+    ],
+    "correta": 3,
+    "audio_acerto": "Exato! Cada enlace E1 oferece trinta canais de voz de sessenta e quatro quilobits por segundo; com dois tributários E1, são sessenta ligações simultâneas.",
+    "audio_erro": "Opa, a correta é a letra D. Um enlace E1 possui trinta e dois intervalos de tempo, mas dois são reservados para sincronismo e sinalização, restando trinta canais de voz por E1, totalizando sessenta ligações."
+  },
+  {
+    "id": 12,
+    "banca": "Cesgranrio - Transpetro 2023 (Q36)",
+    "area": "Sistemas Ópticos e SDH",
+    "enunciado": "Um sistema CWDM ponto a ponto de 16 canais possui uma taxa de dados igual a 2,5 Gbps por canal. O tributário, do padrão SDH definido pela ITU-T G.707, de maior hierarquia e que pode ser transmitido em um único canal do sistema em questão é o",
+    "alternativas": [
+      "A) STM-1",
+      "B) STM-4",
+      "C) STM-16",
+      "D) STM-64",
+      "E) STM-256"
+    ],
+    "correta": 2,
+    "audio_acerto": "Boa! O tributário STM-16 opera a aproximadamente dois vírgula quatrocentos e oitenta e oito gigabits por segundo, cabendo com folga no canal de dois vírgula cinco gigabits.",
+    "audio_erro": "Opa, a correta é a letra C. Um canal de dois vírgula cinco gigabits comporta até o nível STM-16, que opera a dois vírgula quarenta e oito gigabits por segundo; STM-64 já exigiria quase dez gigabits."
+  },
+  {
+    "id": 13,
+    "banca": "Cesgranrio - Transpetro 2023 (Q38)",
+    "area": "Segurança da Informação",
+    "enunciado": "A arquitetura de segurança para o protocolo IP (RFC 2401), também conhecida como IPSec, possui dois modos de operação. O modo em que todo o pacote IP, incluindo o cabeçalho, é encapsulado no corpo de um novo pacote IP com um cabeçalho IP completamente novo é conhecido como modo de",
+    "alternativas": [
+      "A) tunelamento",
+      "B) transporte",
+      "C) encapsulamento",
+      "D) associação",
+      "E) autenticação"
+    ],
+    "correta": 0,
+    "audio_acerto": "Isso! No modo tunelamento do IPSec, todo o datagrama IP original, incluindo seu cabeçalho, é criptografado e encapsulado dentro de um novo pacote IP.",
+    "audio_erro": "Opa, a correta é a letra A. No IPSec existem dois modos: transporte, que protege apenas a carga útil, e tunelamento, que encapsula o pacote IP inteiro sob um novo cabeçalho IP."
+  },
+  {
+    "id": 14,
+    "banca": "Cesgranrio - Transpetro 2023 (Q40)",
+    "area": "Comunicações Celulares (5G)",
+    "enunciado": "A técnica de transmissão OFDM (Orthogonal Frequency Division Multiplexing), utilizada no padrão de redes sem-fio IEEE 802.11 e IEEE 802.16, Sistemas de TV Digital (DVB-T) e rádio digital, foi primeiramente implementada na seguinte geração de sistemas móveis celulares:",
+    "alternativas": [
+      "A) 2G - segunda geração",
+      "B) 2,5G - segunda geração e meia",
+      "C) 3G - terceira geração",
+      "D) 4G - quarta geração",
+      "E) 5G - quinta geração"
+    ],
+    "correta": 3,
+    "audio_acerto": "Boa! A multiplexação por divisão de frequência ortogonal, o OFDM, estreou nas redes móveis celulares comerciais com a quarta geração, o 4G LTE.",
+    "audio_erro": "Opa, a correta é a letra D. Enquanto o 2G usou TDMA e o 3G adotou CDMA, o acesso via OFDM e OFDMA foi introduzido nos sistemas celulares a partir da quarta geração."
+  },
+  {
+    "id": 15,
+    "banca": "Cesgranrio - Transpetro 2023 (Q41)",
+    "area": "Redes IP e QoS",
+    "enunciado": "Entre as técnicas de QoS que podem ser implementadas em uma rede IP, qual possui comportamento por hop, utiliza 6 bits do cabeçalho IP para classificar o pacote por classes e possui os tipos de encaminhamento expresso e garantido?",
+    "alternativas": [
+      "A) IntServ (Integrated Services)",
+      "B) CBWFQ (Class Based Weighted Fair Queueing)",
+      "C) LLQ (Low latency Queueing)",
+      "D) ToS (Type of Service)",
+      "E) DiffServ (Differentiated Services)"
+    ],
+    "correta": 4,
+    "audio_acerto": "Mandou bem! O DiffServ utiliza seis bits DSCP do cabeçalho IP para definir o comportamento por hop, incluindo os encaminhamentos expresso e garantido.",
+    "audio_erro": "Opa, a correta é a letra E. O DiffServ classifica pacotes por meio dos seis bits do campo DSCP e aplica tratamento por hop com classes de encaminhamento expresso e garantido."
+  },
+  {
+    "id": 16,
+    "banca": "Cesgranrio - Transpetro 2023 (Q51)",
+    "area": "Sistemas via Satélite",
+    "enunciado": "Uma das vantagens de sistemas de comunicações baseados em satélites na órbita GEO (geoestacionária), quando comparados a sistemas em órbita LEO (Low Earth Orbit), é a(o)",
+    "alternativas": [
+      "A) baixa latência dos enlaces",
+      "B) baixa atenuação da potência por propagação no espaço livre",
+      "C) baixo custo de lançamento dos satélites",
+      "D) efeito Doppler desprezível na recepção do sinal",
+      "E) possibilidade de cobertura nos polos da Terra"
+    ],
+    "correta": 3,
+    "audio_acerto": "Acertou! Como o satélite geoestacionário acompanha a rotação da Terra e parece parado no céu, o desvio Doppler para estações fixas é praticamente desprezível.",
+    "audio_erro": "Opa, a correta é a letra D. Satélites GEO têm alta latência e maior perda de espaço livre por ficarem a trinta e seis mil quilômetros, mas sua grande vantagem frente ao LEO é a velocidade relativa quase nula, sem efeito Doppler relevante."
+  },
+  {
+    "id": 17,
+    "banca": "Cesgranrio - Transpetro 2023 (Q52)",
+    "area": "Sistemas via Satélite",
+    "enunciado": "Em sistemas de comunicação via satélite, uma das principais vantagens de se implementarem enlaces com utilização da banda de frequências Ka é a",
+    "alternativas": [
+      "A) disponibilidade de maior largura espectral do canal para transmissão.",
+      "B) possibilidade de seu emprego em comunicações militares ou civis.",
+      "C) possibilidade de transmissão sem linha de visada entre satélite e estação.",
+      "D) garantia de alta resiliência contra os efeitos da chuva.",
+      "E) ampliação da área de cobertura na Terra."
+    ],
+    "correta": 0,
+    "audio_acerto": "Boa! A banda Ka opera em frequências mais altas, entre vinte e seis e quarenta gigahertz, oferecendo muito mais largura espectral disponível para altas taxas.",
+    "audio_erro": "Opa, a correta é a letra A. A banda Ka sofre mais atenuação por chuva do que as bandas C e Ku, mas compensa justamente por disponibilizar faixas de espectro bem mais largas."
+  },
+  {
+    "id": 18,
+    "banca": "Cesgranrio - Transpetro 2023 (Q53)",
+    "area": "Sistemas via Satélite",
+    "enunciado": "Em um enlace de descida de um sistema de comunicação via satélite, na localidade da estação terrena, tem-se que: EIRP = 50 dBW; fator (G/T) = 5 dB/K e perda por propagação no espaço livre Lel = 204 dB. Considerando-se que a banda alocada para transmissão é 10 MHz, e desprezando-se as demais perdas de potência (Dado: Constante de Boltzmann = -228,6 dBW/K/Hz), o valor da razão portadora-ruído no receptor, em dB, é:",
+    "alternativas": [
+      "A) 5,4",
+      "B) 7,6",
+      "C) 9,6",
+      "D) 11,4",
+      "E) 13,6"
+    ],
+    "correta": 2,
+    "audio_acerto": "Mandou bem no cálculo! Somando cinquenta mais cinco menos duzentos e quatro mais duzentos e vinte e oito vírgula seis e subtraindo setenta decibéis da banda de dez megahertz, resulta em nove vírgula seis decibéis.",
+    "audio_erro": "Opa, a correta é a letra C. Pela equação de enlace, a razão portadora-ruído é EIRP mais G sobre T menos perdas menos constante de Boltzmann menos dez log da banda de dez megahertz, que resulta em nove vírgula seis decibéis."
+  },
+  {
+    "id": 19,
+    "banca": "Cesgranrio - Transpetro 2023 (Q54)",
+    "area": "Probabilidade e Processos",
+    "enunciado": "Uma empresa possui duas máquinas, M1 e M2, que produzem tampinhas de garrafa de cerveja. Foi observado que apenas 90% das tampinhas produzidas por M1 são aprovadas pelo controle de qualidade (CQ) da fábrica. Durante um certo período de tempo, M1 e M2 produziram, respectivamente, 4.000 e 5.000 tampinhas, que foram reunidas em um recipiente. Escolhendo-se aleatoriamente uma tampinha desse conjunto, qual é a probabilidade de que ela tenha sido produzida por M1 e de que ela seja aprovada no CQ?",
+    "alternativas": [
+      "A) 0,10",
+      "B) 0,15",
+      "C) 0,30",
+      "D) 0,40",
+      "E) 0,60"
+    ],
+    "correta": 3,
+    "audio_acerto": "Boa! A máquina M1 produziu quatro mil de nove mil tampinhas e noventa por cento delas são aprovadas, dando exatamente zero vírgula quatro ou quarenta por cento.",
+    "audio_erro": "Opa, a correta é a letra D. Multiplicamos a probabilidade de a tampinha vir de M1, quatro nonos, pela taxa de aprovação de noventa por cento, chegando a zero vírgula quarenta."
+  },
+  {
+    "id": 20,
+    "banca": "Cesgranrio - Transpetro 2023 (Q56)",
+    "area": "Redes IP e MPLS",
+    "enunciado": "O protocolo MPLS é definido pelo IETF (Internet Engineering Task Force). Consiste em uma tecnologia de chaveamento que possibilita o encaminhamento e a comutação eficientes de fluxos de tráfego através da rede. O MPLS disponibiliza os serviços de QoS, Engenharia de Tráfego e VPN para uma rede baseada em IP, otimizando, dessa forma, o tráfego de rede. O MPLS é um mecanismo em redes de telecomunicações de alto desempenho que direciona dados de um nó da rede para o próximo nó, baseado em uma unidade de menor caminho em vez de em endereços de rede longos, evitando consultas complexas em uma tabela de roteamento. Essas unidades identificam enlaces virtuais entre nós distantes em vez de pontos terminais e são conhecidas como",
+    "alternativas": [
+      "A) blocos",
+      "B) rótulos",
+      "C) células",
+      "D) frames",
+      "E) pacotes"
+    ],
+    "correta": 1,
+    "audio_acerto": "Isso! No MPLS, o encaminhamento rápido evita consultas extensas na tabela IP usando identificadores curtos e fixos chamados rótulos.",
+    "audio_erro": "Opa, a correta é a letra B. A sigla MPLS significa comutação por multiprotocolo de rótulos; cada roteador encaminha o fluxo consultando apenas o rótulo de tamanho curto."
+  },
+  {
+    "id": 21,
+    "banca": "Cesgranrio - Transpetro 2023 (Q57)",
+    "area": "Segurança da Informação",
+    "enunciado": "Em linhas gerais, SSH e SSL são tecnologias para auxiliar a criptografar e a autenticar os dados que trafegam entre dois computadores. No entanto, sob o foco técnico, entre SSH / SSL, existem, respectivamente, as seguintes diferenças cruciais:",
+    "alternativas": [
+      "A) funciona na porta 443 / funciona na porta 587.",
+      "B) é baseado em certificados digitais / é baseado em túneis de rede.",
+      "C) é um protocolo de rede criptográfico / é um protocolo de roteamento.",
+      "D) exige que o cliente se autentique com um nome de usuário e senha ou chave criptográfica / exige autenticação no lado do servidor com o cliente não sendo obrigado a autenticar.",
+      "E) usado para transmissão segura de dados entre duas partes como visitante e servidor de um website / usado para conexão segura e remota a outra máquina para emitir comandos."
+    ],
+    "correta": 3,
+    "audio_acerto": "Boa! No SSH o cliente autentica-se com usuário e senha ou chave criptográfica para acesso remoto, enquanto no SSL o foco é autenticar o servidor via certificado.",
+    "audio_erro": "Opa, a correta é a letra D. O SSH atua na porta vinte e dois exigindo autenticação do cliente no servidor remoto, ao passo que o SSL na web autentica o servidor por certificado sem obrigar autenticação do cliente."
+  },
+  {
+    "id": 22,
+    "banca": "Cesgranrio - Transpetro 2023 (Q58)",
+    "area": "Regulação e Espectro",
+    "enunciado": "O Plano de Atribuição, Destinação e Distribuição de Faixas de Frequências (PDFF) é o instrumento pelo qual a Anatel estabelece quais frequências são atribuídas e destinadas aos serviços de radiocomunicações e de telecomunicações no território nacional, sendo uma das normas para a gestão do espectro no Brasil e uma importante ferramenta de trabalho para os profissionais das telecomunicações. Nesse contexto, qual faixa de frequências é englobada e conhecida por SHF?",
+    "alternativas": [
+      "A) 3 a 30 GHz",
+      "B) 30 a 300 GHz",
+      "C) 300 a 3000 MHz",
+      "D) 30 a 300 MHz",
+      "E) 3 a 30 MHz"
+    ],
+    "correta": 0,
+    "audio_acerto": "Acertou! Na classificação da UIT e do PDFF da Anatel, a faixa de frequências super altas, SHF, vai de três a trinta gigahertz.",
+    "audio_erro": "Opa, a correta é a letra A. VHF vai de trinta a trezentos megahertz, UHF de trezentos megahertz a três gigahertz, SHF de três a trinta gigahertz e EHF de trinta a trezentos gigahertz."
+  },
+  {
+    "id": 23,
+    "banca": "Cesgranrio - Transpetro 2023 (Q59)",
+    "area": "Segurança da Informação",
+    "enunciado": "Firewall é uma solução de segurança baseada em hardware ou software que, a partir de um conjunto de regras, analisa o tráfego de rede para determinar quais operações de transmissão ou recepção de dados podem ser executadas. Entre os tipos existentes, o Firewall de filtragem de pacote é responsável por realizar o controle de acesso à rede, ou seja, todos os pacotes que entram e saem são analisados. Uma vantagem competitiva desse tipo de firewall consiste na(o)",
+    "alternativas": [
+      "A) exigência de autenticação de usuários.",
+      "B) proteção da rede contra pacotes de dados maliciosos.",
+      "C) apresentação de baixo custo e de eficácia bastante satisfatória.",
+      "D) fornecimento de elevado nível de segurança em relação aos pacotes.",
+      "E) garantia da filtragem de protocolo nas camadas de aplicativos."
+    ],
+    "correta": 2,
+    "audio_acerto": "Isso mesmo! O firewall de filtragem de pacotes tem como destaque o baixo custo de implementação e bom desempenho, embora não inspecione conteúdo de aplicação.",
+    "audio_erro": "Opa, a correta é a letra C. O filtro de pacotes tradicional é simples, rápido e de baixo custo, mas não exige autenticação de usuário nem analisa profundamente a camada de aplicação."
+  },
+  {
+    "id": 24,
+    "banca": "Cesgranrio - Transpetro 2023 (Q60)",
+    "area": "Sistemas Ópticos e SDH",
+    "enunciado": "A fibra óptica é um meio de transmissão bastante utilizado nos dias atuais, fabricado com fios de vidro bem finos, que permite alto desempenho de emprego em redes de computadores e de telecomunicações. Quando comparada aos demais meios de transmissão, uma das principais vantagens de emprego consiste na(o)",
+    "alternativas": [
+      "A) imunidade em perdas na confecção de emendas",
+      "B) imunidade às interferências eletromagnéticas",
+      "C) menor resistência às intempéries climáticas",
+      "D) menor velocidade de transmissão",
+      "E) menor custo por metro"
+    ],
+    "correta": 1,
+    "audio_acerto": "Boa! Como transmite pulsos de luz em vidro dielétrico, a fibra óptica é totalmente imune a interferências eletromagnéticas externas.",
+    "audio_erro": "Opa, a correta é a letra B. Diferente dos cabos metálicos de cobre, a fibra óptica conduz luz em material dielétrico, garantindo imunidade contra ruídos e interferências eletromagnéticas."
+  },
+  {
+    "id": 25,
+    "banca": "Cesgranrio - Transpetro 2023 (Q61)",
+    "area": "Redes Locais e Wi-Fi",
+    "enunciado": "A mudança de padrões nas redes wi-fi tem por objetivo atingir maior eficiência. Com a transformação digital, as ondas tecnológicas ficaram mais curtas, exigindo agilidade na definição de novos parâmetros de equipamentos. Nesse sentido, o padrão IEEE-802.11/ax apresenta como melhoria",
+    "alternativas": [
+      "A) operação nas frequências de 1,2 e 5 GHz.",
+      "B) transmissão em velocidades máximas de download de 54 Mbps.",
+      "C) propagação de sinais suportando uma área de cobertura de até 10 km.",
+      "D) emprego de OFDM 4x, que permite velocidades mais altas cobrindo distâncias maiores.",
+      "E) permissão para transmissão MIMO de até 16 streams simultâneos para diferentes usuários."
+    ],
+    "correta": 3,
+    "audio_acerto": "Mandou bem! O Wi-Fi 6, padrão IEEE 802.11ax, introduziu símbolos OFDM quatro vezes mais longos, aumentando robustez em ambientes externos e eficiência espectral.",
+    "audio_erro": "Opa, a correta é a letra D. O padrão 802.11ax opera em dois vírgula quatro e cinco gigahertz com velocidades muito acima de cinquenta e quatro megabits e adota subportadoras mais estreitas com OFDM quatro vezes maior."
+  },
+  {
+    "id": 26,
+    "banca": "Cesgranrio - Transpetro 2023 (Q62)",
+    "area": "Redes Locais e Wi-Fi",
+    "enunciado": "Em uma rede cabeada de computadores, switches de níveis 2 e 3 operam na solução de problemas de congestionamento com funcionalidades de roteamento e comutação de pacotes. Tendo por foco o Modelo de Referência ISI/ISO, os níveis 2 e 3 fazem referência, respectivamente, às camadas",
+    "alternativas": [
+      "A) enlace e rede",
+      "B) física e enlace",
+      "C) rede e transporte",
+      "D) transporte e aplicação",
+      "E) aplicação e física"
+    ],
+    "correta": 0,
+    "audio_acerto": "Acertou! No modelo de referência OSI, a camada dois é a de enlace, onde atuam switches comuns, e a camada três é a de rede, onde ocorre o roteamento.",
+    "audio_erro": "Opa, a correta é a letra A. A ordem das primeiras camadas do modelo OSI é física no nível um, enlace no nível dois e rede no nível três."
+  },
+  {
+    "id": 27,
+    "banca": "Cesgranrio - Transpetro 2023 (Q63)",
+    "area": "Regulação e Espectro",
+    "enunciado": "A Lei Geral de Telecomunicações dispõe sobre a organização dos serviços de telecomunicações, a criação e o funcionamento de um órgão regulador e outros aspectos institucionais, nos termos da Emenda Constitucional nº 8, de 1995. De acordo com o art. 2º dessa Lei, o Poder Público tem o dever de",
+    "alternativas": [
+      "A) garantir, a toda a população, o acesso às telecomunicações, a tarifas e preços razoáveis, em condições adequadas.",
+      "B) criar oportunidades de investimento e estimular o desenvolvimento social, em ambiente competitivo.",
+      "C) criar condições para ampliação da conectividade e da exclusão digital, priorizando a cobertura de estabelecimentos privados de ensino.",
+      "D) estimular a expansão do uso de redes e serviços de telecomunicações pelos serviços de interesse público em benefício da população mundial.",
+      "E) adotar medidas que promovam a competição e a diversidade dos serviços, incrementem sua oferta e propiciem padrões de qualidade compatíveis com a exigência dos empresários."
+    ],
+    "correta": 0,
+    "audio_acerto": "Boa! Pelo artigo segundo da Lei Geral de Telecomunicações, o Poder Público tem o dever de garantir a toda a população o acesso às telecomunicações a tarifas razoáveis.",
+    "audio_erro": "Opa, a correta é a letra A. O artigo segundo da LGT estabelece como dever do Poder Público assegurar acesso universal à população brasileira em condições adequadas e tarifas razoáveis."
+  },
+  {
+    "id": 28,
+    "banca": "Cesgranrio - Transpetro 2023 (Q64)",
+    "area": "Redes Locais e Wi-Fi",
+    "enunciado": "O Power over Ethernet (PoE) é uma funcionalidade de rede, definida pelas normas IEEE 802.3/af e 802.3/at, que permite aos cabos Ethernet fornecerem energia a dispositivos de rede através da ligação de dados existente. De acordo com o padrão IEEE 802.3/af, valores são especificados, como energia para dispositivo alimentado, máxima potência por porta e pares energizados, ressaltando que os dispositivos suportados são as câmeras de vigilância estáticas, os telefones VoIP e os pontos de acesso sem fio. Nesse contexto, que valores são especificados, respectivamente, para a máxima potência por porta e a quantidade de pares energizados?",
+    "alternativas": [
+      "A) 15,4 W e 4",
+      "B) 15,4 W e 2",
+      "C) 60 W e 2",
+      "D) 30 W e 4",
+      "E) 30 W e 2"
+    ],
+    "correta": 1,
+    "audio_acerto": "Isso! O padrão PoE original IEEE 802.3af fornece até quinze vírgula quatro watts por porta utilizando apenas dois pares trançados do cabo Ethernet.",
+    "audio_erro": "Opa, a correta é a letra B. A norma 802.3af especifica potência máxima de quinze vírgula quatro watts na porta do equipamento fornecedor e utiliza dois pares de fios; trinta watts já pertence ao 802.3at."
+  },
+  {
+    "id": 29,
+    "banca": "Cesgranrio - Transpetro 2023 (Q65)",
+    "area": "Redes IP e QoS",
+    "enunciado": "O QoS refere-se a um conjunto de tecnologias funcionando em uma rede para assegurar sua capacidade de executar tráfego de alta prioridade e aplicativos de forma totalmente confiável com a capacidade de rede limitada. Na implementação de QoS em redes IP, é utilizado o serviço DiffServ, que utiliza a estratégia que pode ser implementada, em grande parte, no local em cada roteador, sem configuração antecipada e sem ter de envolver todo o caminho. Essa abordagem é conhecida como qualidade de serviço baseada no(a)",
+    "alternativas": [
+      "A) fluxo",
+      "B) processo",
+      "C) pacote",
+      "D) função",
+      "E) classe"
+    ],
+    "correta": 4,
+    "audio_acerto": "Boa! O DiffServ implementa qualidade de serviço baseada em classes de tráfego agregadas, permitindo configuração local em cada roteador sem reserva prévia por fluxo.",
+    "audio_erro": "Opa, a correta é a letra E. Ao contrário do IntServ, que reserva recursos por fluxo individual, o DiffServ agrupa o tráfego em classes de serviço tratadas localmente por cada roteador."
+  },
+  {
+    "id": 30,
+    "banca": "Cesgranrio - Transpetro 2023 (Q66)",
+    "area": "Redes IP e QoS",
+    "enunciado": "Entre os protocolos de roteamento, um é dinâmico e funciona com base em estado de link, usa um algoritmo para calcular o menor custo até um destino, é não proprietário e, quando ocorrem alterações na topologia, provoca uma grande quantidade de atualizações de roteamento. Paralelamente, é um protocolo que consegue analisar, interpretar e registrar dados dos roteadores conectados a um servidor, para, posteriormente, escolher um melhor caminho para entregar os pacotes da rede. Esse protocolo é conhecido pela sigla",
+    "alternativas": [
+      "A) RIP",
+      "B) BGP",
+      "C) STP",
+      "D) EGP",
+      "E) OSPF"
+    ],
+    "correta": 4,
+    "audio_acerto": "Acertou! O OSPF é um protocolo de roteamento dinâmico aberto baseado em estado de enlace, que usa o algoritmo de Dijkstra para calcular o menor custo.",
+    "audio_erro": "Opa, a correta é a letra E. Protocolos RIP são de vetor de distância, BGP é vetor de caminho e STP é de camada dois; o protocolo aberto baseado em estado de link é o OSPF."
+  },
+  {
+    "id": 31,
+    "banca": "Cesgranrio - Transpetro 2018 (Q23)",
+    "area": "Sistemas Ópticos e SDH",
+    "enunciado": "O DWDM (Dense Wavelength Division Multiplexing) é uma tecnologia que pode combinar dezenas de canais em uma única fibra, economizando fibras e equipamentos de transmissão. Na arquitetura DWDM, um módulo adapta a taxa arbitrária do sinal óptico do equipamento cliente SDH ou Ethernet e mapeia seu comprimento de onda ao canal DWDM escolhido, compatível com o plano de frequências padronizado pelas normas ITU-T. Nesse emprego, o módulo é usado para cada extremo dos links DWDM, assim como interface bidirecional entre uma interface de cliente e uma interface de linha. O modo regenerador do módulo fornece a função regeneradora 3R (re-amplification, re-shaping, re-timing de um canal de sinal óptico). Como é conhecido esse módulo?",
+    "alternativas": [
+      "A) Filtro",
+      "B) Controlador",
+      "C) Multiplexador e Demultiplexador Óptico",
+      "D) Amplificador de Linha",
+      "E) Transponder"
+    ],
+    "correta": 4,
+    "audio_acerto": "Boa! No DWDM, o transponder converte o sinal do cliente para um comprimento de onda padronizado na grade ITU-T e realiza regeneração 3R.",
+    "audio_erro": "Opa, a correta é a letra E. O módulo responsável por mapear o sinal do equipamento cliente para o canal óptico DWDM com regeneração 3R é o transponder."
+  },
+  {
+    "id": 32,
+    "banca": "Cesgranrio - Transpetro 2018 (Q24)",
+    "area": "Sistemas Ópticos e SDH",
+    "enunciado": "CWDM (Coarse Wavelength Division Multiplexing) é uma tecnologia para fibra óptica que utiliza a multiplexação de comprimento de onda, na qual a transmissão é realizada utilizando 18 canais com comprimentos de onda entre 1270 nm e 1610 nm, além de espaçamento padrão entre canais, sendo a largura do canal de 13 nm em distâncias de até 120 km. Qual é o valor padrão para o espaçamento entre canais?",
+    "alternativas": [
+      "A) 20 nm",
+      "B) 50 nm",
+      "C) 100 nm",
+      "D) 200 nm",
+      "E) 500 nm"
+    ],
+    "correta": 0,
+    "audio_acerto": "Isso mesmo! Os dezoito canais do padrão CWDM entre mil duzentos e setenta e mil seiscentos e dez nanômetros possuem espaçamento padrão de vinte nanômetros.",
+    "audio_erro": "Opa, a correta é a letra A. No CWDM, os canais são espaçados de vinte em vinte nanômetros, permitindo lasers não refrigerados mais simples e baratos do que no DWDM."
+  },
+  {
+    "id": 33,
+    "banca": "Cesgranrio - Transpetro 2018 (Q25)",
+    "area": "Redes Locais e Wi-Fi",
+    "enunciado": "No que diz respeito aos padrões para redes wireless, há uma tecnologia que é opcional para o IEEE-802.11/n, mas obrigatória para o IEEE-802.11/ac, pois oferece emissão inteligente, com o objetivo de melhorar a transmissão de dados e o alcance da rede Wi-Fi. Essa tecnologia age focando o sinal em uma direção específica, onde um ou mais dispositivos estão conectados e, com isso, a transmissão entre smartphone e o roteador, por exemplo, tem uma qualidade melhor, menos suscetível a interferências e com alcance ampliado. Como é denominada essa tecnologia?",
+    "alternativas": [
+      "A) Perfoming",
+      "B) Slipforming",
+      "C) Conforming",
+      "D) Ausforming",
+      "E) Beamforming"
+    ],
+    "correta": 4,
+    "audio_acerto": "Boa! O beamforming direciona dinamicamente os lóbulos de radiação em direção aos dispositivos conectados, aumentando alcance e relação sinal-ruído.",
+    "audio_erro": "Opa, a correta é a letra E. A técnica de conformação de feixe que concentra a energia de rádio em direção ao receptor no Wi-Fi 802.11n e 802.11ac chama-se beamforming."
+  },
+  {
+    "id": 34,
+    "banca": "Cesgranrio - Transpetro 2018 (Q30)",
+    "area": "Redes Locais e Wi-Fi",
+    "enunciado": "As redes sem fio são configuradas com sistemas de encriptação, que visam a garantir a confidencialidade dos dados. Atualmente, o sistema mais empregado junto aos padrões IEEE-802.11/n/ac utiliza o AES, um método de criptografia seguro, mas pesado. Qual é a sigla que representa esse sistema de encriptação?",
+    "alternativas": [
+      "A) RC4",
+      "B) WEP",
+      "C) WPA2",
+      "D) WPA",
+      "E) TKIP"
+    ],
+    "correta": 2,
+    "audio_acerto": "Acertou! O WPA2 utiliza o protocolo CCMP baseado na cifra AES, oferecendo proteção muito superior ao WEP e ao TKIP do WPA original.",
+    "audio_erro": "Opa, a correta é a letra C. WEP e TKIP utilizam a cifra RC4, considerada vulnerável; quem emprega criptografia AES por padrão nas redes 802.11n e ac é o WPA2."
+  },
+  {
+    "id": 35,
+    "banca": "Cesgranrio - Transpetro 2018 (Q31)",
+    "area": "Princípios de Telecomunicações",
+    "enunciado": "No que diz respeito às técnicas de voz e vídeo, PCM e telefonia TDM, no processo de transformação de um sinal analógico em um sinal digital, uma das fases consiste em refinar o sinal amostrado, funcionando como um “arredondamento” dos diversos valores amostrados sobre níveis de valores estabelecidos. Como é denominada essa fase?",
+    "alternativas": [
+      "A) otimização",
+      "B) codificação",
+      "C) quantização",
+      "D) compressão",
+      "E) multiplexação"
+    ],
+    "correta": 2,
+    "audio_acerto": "Boa! Na conversão analógico-digital PCM, a quantização mapeia cada amostra contínua para o nível discreto mais próximo dentro da escala adotada.",
+    "audio_erro": "Opa, a correta é a letra C. Os três passos básicos do PCM são amostragem no tempo, quantização das amplitudes em níveis discretos e codificação binária."
+  },
+  {
+    "id": 36,
+    "banca": "Cesgranrio - Transpetro 2018 (Q35)",
+    "area": "Redes IP e QoS",
+    "enunciado": "O Internet Protocol (IP) versão 4 usa um mecanismo de entrega não confiável e sem conexão. O datagrama IPv4 é dividido em duas partes: cabeçalho do datagrama e área de dados do datagrama. O campo checksum, localizado no cabeçalho do datagrama IPv4, faz o controle de integridade dos valores presentes",
+    "alternativas": [
+      "A) apenas nos campos de endereços de origem e destino do cabeçalho.",
+      "B) apenas nos campos de endereços de origem e destino, e de tamanho do cabeçalho.",
+      "C) apenas nos campos de endereços de origem e destino, versão, TTL, protocolo e tamanho do cabeçalho.",
+      "D) apenas em todo o cabeçalho do datagrama.",
+      "E) em todo o cabeçalho do datagrama e em toda a área de dados do datagrama."
+    ],
+    "correta": 3,
+    "audio_acerto": "Exato! O campo checksum do cabeçalho IPv4 verifica apenas a integridade do próprio cabeçalho do datagrama, deixando a carga útil para camadas superiores.",
+    "audio_erro": "Opa, a correta é a letra D. Para evitar recalcular grandes blocos a cada roteador que decrementa o TTL, o checksum do IPv4 cobre exclusivamente o cabeçalho do datagrama."
+  },
+  {
+    "id": 37,
+    "banca": "Cesgranrio - Transpetro 2018 (Q38)",
+    "area": "Redes IP e QoS",
+    "enunciado": "A notação CIDR (Classless Inter-Domain Routing) representa o tamanho da máscara em decimal e usa uma barra para separá-la do endereço. Um administrador de rede está autorizado a usar o bloco de endereços 10.15.212.0/22 na sua rede interna. O último endereço válido nesse bloco de endereços é o",
+    "alternativas": [
+      "A) 10.15.255.255",
+      "B) 10.15.212.127",
+      "C) 10.15.212.255",
+      "D) 10.15.213.255",
+      "E) 10.15.215.255"
+    ],
+    "correta": 4,
+    "audio_acerto": "Mandou bem! Uma máscara barra vinte e dois agrupa quatro blocos barra vinte e quatro consecutivos: duzentos e doze, duzentos e treze, duzentos e quatorze e duzentos e quinze, terminando em duzentos e quinze ponto duzentos e cinquenta e cinco.",
+    "audio_erro": "Opa, a correta é a letra E. Com prefixo barra vinte e dois, sobram dez bits de host, equivalente a quatro redes classe C consecutivas a partir de duzentos e doze, fechando em 10.15.215.255."
+  },
+  {
+    "id": 38,
+    "banca": "Cesgranrio - Transpetro 2018 (Q39)",
+    "area": "Redes IP e QoS",
+    "enunciado": "O problema de mapear os endereços de alto nível em endereços físicos é conhecido como problema de resolução. O protocolo que permite que um host encontre o endereço físico de um host de destino na mesma rede física, dado apenas o endereço IP do destino, é o",
+    "alternativas": [
+      "A) BOOTP",
+      "B) DHCP",
+      "C) ARP",
+      "D) PXE",
+      "E) TFTP"
+    ],
+    "correta": 2,
+    "audio_acerto": "Boa! O protocolo ARP resolve o endereço IP de destino na mesma sub-rede para o respectivo endereço físico MAC por meio de requisição em broadcast.",
+    "audio_erro": "Opa, a correta é a letra C. DHCP e BOOTP atribuem IPs dinamicamente, enquanto o ARP é o protocolo responsável por descobrir o endereço MAC correspondente a um endereço IP local."
+  },
+  {
+    "id": 39,
+    "banca": "Cesgranrio - Transpetro 2018 (Q40)",
+    "area": "Redes IP e QoS",
+    "enunciado": "Quando um datagrama IP é maior do que a MTU (Maximum Transmission Unit) da rede que deve ser atravessada, a fragmentação é necessária. No IPv6, a fragmentação é permitida e",
+    "alternativas": [
+      "A) nenhuma fragmentação ocorre nos roteadores intermediários.",
+      "B) os roteadores intermediários devem utilizar um cabeçalho de extensão apropriado.",
+      "C) os roteadores intermediários devem apenas copiar o cabeçalho original para cada um dos fragmentos criados.",
+      "D) a origem deve fazer a fragmentação, limitada a 1280 octetos.",
+      "E) tanto roteadores intermediários quanto a origem podem fazer a fragmentação, respeitando sempre o MTU."
+    ],
+    "correta": 0,
+    "audio_acerto": "Acertou! No IPv6, roteadores intermediários nunca fragmentam pacotes; se exceder o MTU, descartam o pacote e a origem realiza o ajuste via Path MTU Discovery.",
+    "audio_erro": "Opa, a correta é a letra A. Uma das maiores simplificações do IPv6 frente ao IPv4 é proibir a fragmentação nos roteadores do caminho, deixando essa tarefa exclusiva para o nó de origem."
+  },
+  {
+    "id": 40,
+    "banca": "Cesgranrio - Transpetro 2018 (Q52)",
+    "area": "Sistemas via Satélite",
+    "enunciado": "Em uma comunicação via satélite utilizando a banda Ku, além da perda por propagação no espaço livre, o sinal transmitido sofre atenuação significativa devido aos seguintes fatores:",
+    "alternativas": [
+      "A) absorção pelo vapor d’água não condensado e chuva",
+      "B) cintilação troposférica e chuva",
+      "C) absorção pelo vapor d’água não condensado e rotação de Faraday da polarização linear",
+      "D) cintilação ionosférica e chuva",
+      "E) cintilação ionosférica e cintilação troposférica"
+    ],
+    "correta": 1,
+    "audio_acerto": "Boa! Operando entre doze e dezoito gigahertz, a banda Ku sofre forte atenuação principalmente por chuva e por cintilação troposférica.",
+    "audio_erro": "Opa, a correta é a letra B. Na banda Ku as frequências são altas demais para efeitos ionosféricos severos, mas sofrem atenuação expressiva causada por chuvas e pela cintilação na troposfera."
+  }
+]
